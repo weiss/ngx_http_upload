@@ -27,7 +27,10 @@ my %custom_headers = (
     'Access-Control-Allow-Origin' => '*',
     'Access-Control-Allow-Methods' => 'OPTIONS, HEAD, GET, PUT',
     'Access-Control-Allow-Headers' => 'Authorization, Content-Type',
-    'Access-Control-Allow-Credentials' => 'true',
+    'Cross-Origin-Resource-Policy' => 'cross-origin',
+    'Content-Security-Policy' => "default-src 'none'; frame-ancestors 'none'",
+    'Referrer-Policy' => 'no-referrer',
+    'X-Content-Type-Options' => 'nosniff',
 );
 
 ## END OF CONFIGURATION ----------------------------------------------
